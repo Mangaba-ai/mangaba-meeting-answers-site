@@ -11,7 +11,7 @@
         <title>Mangaba Meeting Answers — meeting copilot</title>
         <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
         <!-- Bootstrap icons-->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
         <!-- Fonte da marca-->
         <link rel="preconnect" href="https://fonts.gstatic.com" />
         <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
@@ -33,11 +33,12 @@
                         <li class="nav-item"><a class="nav-link me-lg-3" href="#recursos">Features</a></li>
                         <li class="nav-item"><a class="nav-link me-lg-3" href="#calibracao">Calibration</a></li>
                         <li class="nav-item"><a class="nav-link me-lg-3" href="#dados">Data</a></li>
+                        <li class="nav-item"><a class="nav-link me-lg-3" href="#download">Download</a></li>
                     </ul>
-                    <a class="btn btn-primary rounded-pill px-3 mb-2 mb-lg-0" href="mailto:dheiver.santos@mangaba.ia.br?subject=Mangaba%20Meeting%20Answers%20-%20request%20access">
+                    <a class="btn btn-primary rounded-pill px-3 mb-2 mb-lg-0" href="#download">
                         <span class="d-flex align-items-center">
-                            <i class="bi-envelope-fill me-2"></i>
-                            <span class="small">Request access</span>
+                            <i class="bi-download me-2"></i>
+                            <span class="small">Download</span>
                         </span>
                     </a>
                 </div>
@@ -52,7 +53,7 @@
                             <h1 class="display-3 lh-1 mb-3">Your copilot in the meeting.</h1>
                             <p class="lead fw-normal text-muted mb-4">Transcribes you and the other participants, notices when a question is for you and shows what to say within 1 to 2 seconds.</p>
                             <div class="d-flex flex-column flex-lg-row align-items-center gap-3">
-                                <a class="btn btn-primary btn-lg rounded-pill px-4" href="mailto:dheiver.santos@mangaba.ia.br?subject=Mangaba%20Meeting%20Answers%20-%20request%20access">Request access</a>
+                                <a class="btn btn-primary btn-lg rounded-pill px-4" href="#download">Download</a>
                                 <span class="meta-app">macOS 14.2+, Windows 10+ and Linux</span>
                             </div>
                         </div>
@@ -190,12 +191,40 @@
                 </div>
             </div>
         </section>
+        <!-- Download-->
+        <section class="bg-light" id="download">
+            <div class="container px-5">
+                <h2 class="display-5 lh-1 mb-3 text-center">Download</h2>
+                <p class="lead text-muted text-center mb-5">Version 0.1.0 · free to install</p>
+                <div class="row gx-5 gy-4 text-center">
+                    <div class="col-md-4">
+                        <i class="bi-apple d-block mb-2 fs-1"></i>
+                        <a class="btn btn-primary rounded-pill px-4 mb-2" href="https://github.com/Mangaba-ai/mangaba-meeting-answers-site/releases/latest/download/Mangaba-Meeting-Answers-mac-arm64.dmg">macOS (.dmg)</a>
+                        <p class="small text-muted mb-0">macOS 14.2+ on Apple Silicon (M1 or newer). The first time, macOS blocks the app: open System Settings → Privacy &amp; Security and click <strong>Open Anyway</strong>.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <i class="bi-windows d-block mb-2 fs-1"></i>
+                        <a class="btn btn-primary rounded-pill px-4 mb-2" href="https://github.com/Mangaba-ai/mangaba-meeting-answers-site/releases/latest/download/Mangaba-Meeting-Answers-windows-x64.exe">Windows (.exe)</a>
+                        <p class="small text-muted mb-0">Windows 10+ (64-bit). On the SmartScreen warning, click <strong>More info → Run anyway</strong>.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <i class="bi-ubuntu d-block mb-2 fs-1"></i>
+                        <a class="btn btn-primary rounded-pill px-4 mb-2" href="https://github.com/Mangaba-ai/mangaba-meeting-answers-site/releases/latest/download/Mangaba-Meeting-Answers-linux-x64.AppImage">Linux (.AppImage)</a>
+                        <p class="small text-muted mb-0">x64. Or the <a href="https://github.com/Mangaba-ai/mangaba-meeting-answers-site/releases/latest/download/Mangaba-Meeting-Answers-linux-amd64.deb">.deb package</a> for Debian and Ubuntu.</p>
+                    </div>
+                </div>
+                <div class="text-center mt-5">
+                    <p class="text-muted mb-1">Transcription works right away. Ready answers need an access key from Mangaba: <a href="mailto:dheiver.santos@mangaba.ia.br?subject=Mangaba%20Meeting%20Answers%20-%20request%20access">request yours</a>, then save it in <code>~/.config/mangaba/meeting-answers.json</code> as <code>{"llm": {"apiKey": "YOUR_KEY"}}</code>.</p>
+                    <p class="small text-muted mb-0">The installers are not signed yet, which is why your system warns you. <a href="https://github.com/Mangaba-ai/mangaba-meeting-answers-site/releases/latest">All files and SHA-256 checksums</a>.</p>
+                </div>
+            </div>
+        </section>
         <!-- Final call to action-->
         <section class="cta cta-mangaba bg-gradient-primary-to-secondary">
             <div class="cta-content">
                 <div class="container px-5 text-center">
                     <h2 class="text-white display-4 lh-1 mb-4">Try it in your next meeting.</h2>
-                    <a class="btn btn-outline-light py-3 px-4 rounded-pill" href="mailto:dheiver.santos@mangaba.ia.br?subject=Mangaba%20Meeting%20Answers%20-%20request%20access">Request access</a>
+                    <a class="btn btn-outline-light py-3 px-4 rounded-pill" href="#download">Download</a>
                     <p class="text-white mt-3 mb-0 small">dheiver.santos@mangaba.ia.br</p>
                 </div>
             </div>
