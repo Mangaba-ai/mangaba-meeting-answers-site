@@ -11,7 +11,7 @@
     function paint() {
       var d = get() === 'dark';
       i.className = d ? 'bi-sun' : 'bi-moon';
-      b.title = d ? 'Switch to light theme' : 'Switch to dark theme';
+      b.title = d ? 'Mudar para o tema claro' : 'Mudar para o tema escuro';
     }
     b.addEventListener('click', function () {
       var t = get() === 'dark' ? 'light' : 'dark';
