@@ -1,7 +1,7 @@
-// Tema: dark (padrão) | light, chave 'mangaba-theme'. Carregado no <head> para evitar flash.
+// Tema: light (padrão) | dark, chave 'mangaba-theme'. Carregado no <head> para evitar flash.
 (function () {
   var K = 'mangaba-theme';
-  function get() { try { return localStorage.getItem(K) === 'light' ? 'light' : 'dark'; } catch (e) { return 'dark'; } }
+  function get() { try { return localStorage.getItem(K) === 'dark' ? 'dark' : 'light'; } catch (e) { return 'light'; } }
   function apply(t) { document.documentElement.setAttribute('data-theme', t); }
   apply(get());
   document.addEventListener('DOMContentLoaded', function () {

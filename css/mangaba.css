@@ -1,8 +1,8 @@
 /* Identidade Mangaba AI sobre o tema Start Bootstrap New Age (MIT).
-   Dois temas: Grafite (escuro, padrão) e Folha (claro), via data-theme em <html>.
+   Dois temas: Grafite (escuro) e Folha (claro, padrão), via data-theme em <html>.
    Laranja único #F97518 (texto sobre ele sempre #1E0D01). */
 
-:root, :root[data-theme="dark"] {
+:root[data-theme="dark"] {
   color-scheme: dark;
   --mg-bg: #171412; --mg-surface: #1F1B18; --mg-hover: #2E2823; --mg-active: #3A322C; --mg-border: #2E2823;
   --mg-text: #F5EFEA; --mg-muted: #A89C92;
@@ -16,7 +16,7 @@
   --bs-body-bg: #171412; --bs-body-color: #F5EFEA; --bs-border-color: #2E2823;
   --bs-heading-color: #F5EFEA; --bs-link-color: #FDBA8C; --bs-link-hover-color: #FDBA8C;
 }
-:root[data-theme="light"] {
+:root, :root[data-theme="light"] {
   color-scheme: light;
   --mg-bg: #FFFFFF; --mg-surface: #F5F7F3; --mg-hover: #EEF2EA; --mg-active: #E2E6DE; --mg-border: #E2E6DE;
   --mg-text: #1B1F1A; --mg-muted: #5E665C;
